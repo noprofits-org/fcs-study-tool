@@ -2,7 +2,7 @@
 
 ## Overview
 
-The FCS Manual Study Tool is an interactive web-based learning application designed to help Family & Children's Services workers master the content in the Wellpoint FCS Provider Manual. This comprehensive study tool includes questions, scenarios, key terms, and flashcards to reinforce critical knowledge needed for field work.
+The FCS Manual Study Tool is an interactive web-based learning application designed to help Foundational Community Supports workers master the content in the Wellpoint FCS Provider Manual. This comprehensive study tool includes questions, scenarios, key terms, and flashcards to reinforce critical knowledge needed for field work.
 
 ## Purpose
 
@@ -177,4 +177,4 @@ This study tool is for educational purposes only. Always refer to the official F
 
 ---
 
-*Created for Wellpoint Family & Children's Services Training Department*
+*Created for Wellpoint Foundational Community Supports Training Department*
